@@ -106,7 +106,7 @@ StellaRecord と Alpheratz は、Polaris の `InstallLocation/Data/archive` を�
 ├─ rust-toolchain.toml       stable toolchain・Windows target
 ├─ package.json              Tauri CLI command
 ├─ docs/                     現行の公開文書
-└─ AGENT.md                  project-specific routing
+└─ AGENTS.md                 project-specific routing
 ```
 
 ## Documentation

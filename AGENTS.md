@@ -1,4 +1,4 @@
-# Polaris Agent Entry
+# Polaris Agents Entry
 
 The global Codex rules apply. This file contains only Polaris-specific routing and constraints.
 
